@@ -1,17 +1,18 @@
 # Como clonar en STS
 - En primer lugar seleccionamos la opción de clonar por URL
-[Foto1](https://unioviedo-my.sharepoint.com/:i:/g/personal/uo252367_uniovi_es/EfiC47xCSG9Mm_jwBncmU3sBkbLyIy1m67iaaGDpbWojOQ?e=OOfKZX)
+![Foto1](https://github.com/Arquisoft/Inci_e1a/blob/master/Clonar%20Proyecto%20ASW/Foto1.JPG)
 
 - Después seleccionamos la opción de clonar submodulos
-[Foto2](https://unioviedo-my.sharepoint.com/:i:/g/personal/uo252367_uniovi_es/ERsC2L8srPhOmiyVgM9tJ_sBkPHKECC790wikRGkJE0jdQ?e=RnEORS)
+![Foto2](https://github.com/Arquisoft/Inci_e1a/blob/master/Clonar%20Proyecto%20ASW/Foto2.JPG)
 
-
+- Lo importamos como proyecto general
+![Foto3](https://github.com/Arquisoft/Inci_e1a/blob/master/Clonar%20Proyecto%20ASW/Foto3.JPG)
 
 - Una vez importado seleccionamos la opcion configure and detect nested proyects
-[Foto3](https://unioviedo-my.sharepoint.com/:i:/g/personal/uo252367_uniovi_es/Edj7PhOopPBJj0F3a8IfyTwBVexANTtB6-cGFcLrXkBfqw?e=op5euX)
+![Foto4](https://github.com/Arquisoft/Inci_e1a/blob/master/Clonar%20Proyecto%20ASW/Foto5.JPG)
 
 - Nos deberia salir esta pantalla
-[Foto4](https://unioviedo-my.sharepoint.com/:i:/g/personal/uo252367_uniovi_es/Eb1vZxuTnsJIqe31JRkIoEUBZx2tZuz6677hK4U1U4NLsw?e=3Z6QOY)
+![Foto5](https://github.com/Arquisoft/Inci_e1a/blob/master/Clonar%20Proyecto%20ASW/Foto6.JPG)
 
 - Le damos a finalizar y esperamos a que se carguen todos los proyectos de tal forma que quede algo asi
-[Foto5](https://unioviedo-my.sharepoint.com/:i:/g/personal/uo252367_uniovi_es/EU1Cy6HzcX1DuLCmwi1y8x0BS1ozWzsJRmulh-0tr0PK5Q?e=H5F9G8)
+![Foto6](https://github.com/Arquisoft/Inci_e1a/blob/master/Clonar%20Proyecto%20ASW/Foto9.JPG)
