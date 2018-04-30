@@ -1,0 +1,86 @@
+Por motivos de persistencia, accesibilidad y disponibilidad, hemos desplegado finalmente usando máquinas virtuales EC2 de Amazon Web Services.
+
+<h1>Módulos</h1>
+
+Cada módulo está desplegado en su máquina independiente del resto.
+
+<table>
+<tr>
+<th>Módulo</th>
+<th>ip</th>
+</tr>
+<tr>
+<td>Agent</td>
+<td>18.236.186.26</td>
+</tr>
+<tr>
+<td>Loader</td>
+<td>52.88.207.156</td>
+</tr>
+<tr>
+<td>Manager</td>
+<td>34.217.28.2</td>
+</tr>
+<tr>
+<td>Dashboard</td>
+<td>54.203.151.22</td>
+</tr>
+</table>
+
+Para acceder a las máquinas, por SSH usuario "ubuntu" usando clave privada (pedir).
+
+Tras hacer cambios en la rama máster de cada módulo:
+* Acceder a la máquinaX
+* Si está corriendo detenerlo
+* Traer los cambios `git pull origin master`
+* Ejecutar de nuevo.
+
+<h1>Bases de Datos</h1>
+
+Además de los módulos, las bases de datos también están desplegadas en instancias ec2
+
+<table>
+<tr>
+<th>Módulos</th>
+<th>ip:puerto</th>
+<th>Base de Datos</th>
+<th>Usuario</th>
+<th>Contraseña</th>
+</tr>
+<tr>
+<td>Loader/Agent</td>
+<td>54.190.197.178:3306</td>
+<td>agent</td>
+<td>agent</td>
+<td>respeto</td>
+</tr>
+<tr>
+<td>InciManager/InciDashboard</td>
+<td>34.210.218.163:3306</td>
+<td>inci</td>
+<td>inci</td>
+<td>respeto</td>
+</tr>
+</table>
+
+Para manejar las bases de datos se puede configurar un administrador de bases de datos como dbvisualizer con los parámetros de la tabla. También se puede acceder a la consola MySQL en cada máquina.
+
+<h1>Kafka</h1>
+
+Correr kafka en una máquina micro de ec2 finalmente no ha sido posible. Usamos el servicio gratuito de cloudkarafka
+
+<table>
+<tr>
+<th>Host:puerto</th>
+<th>Usuario</th>
+<th>Contraseña</th>
+<th>Prefijo Topics</th>
+</tr>
+<tr>
+<td>velomobile-01.srvs.cloudkafka.com:9094</td>
+<td>477f1kw4</td>
+<td>npVPOgHneVneFDxkplFgwHaGJPbgClLe</td>
+<td>477f1kw4-</td>
+</tr>
+</table>
+
