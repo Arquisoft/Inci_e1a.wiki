@@ -33,7 +33,8 @@ Tras hacer cambios en la rama máster de cada módulo:
 * Acceder a la máquinaX
 * Si está corriendo detenerlo
 * Traer los cambios `git pull origin master`
-* Ejecutar de nuevo.
+* Compilar con `mvn clean install -DskipTests`  
+* Ejecutar de nuevo. `java -jar target/paquete.jar`
 
 <h1>Bases de Datos</h1>
 
