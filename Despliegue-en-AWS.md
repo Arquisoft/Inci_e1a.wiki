@@ -31,10 +31,10 @@ Para acceder a las máquinas, por SSH usuario "ubuntu" usando clave privada (ped
 
 Tras hacer cambios en la rama máster de cada módulo:
 * Acceder a la máquinaX
-* Si está corriendo detenerlo
+* Si está corriendo detenerlo `kill PID`
 * Traer los cambios `git pull origin master`
 * Compilar con `mvn clean install -DskipTests`  
-* Ejecutar de nuevo. `java -jar target/paquete.jar`
+* Ejecutar de nuevo. `hohup java -jar target/paquete.jar`
 
 <h1>Bases de Datos</h1>
 
