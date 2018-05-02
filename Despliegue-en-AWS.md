@@ -91,7 +91,7 @@ Correr kafka en una máquina micro de ec2 finalmente no ha sido posible. Usamos 
 <dd><a href="http://34.217.28.2:8080/incidence/add">Añadir incidencia</a></dd>
 <dd><a href="http://34.217.28.2:8080/incidence/list">Listar incidencias de un agente</a></dd>
 <dt>DashBoard</dt>
-<dd><a href="https://github.com/Arquisoft/Inci_e1a/wiki/Despliegue-en-AWS/">Enlace 1</dd>
+<dd><a href="http://54.203.151.22:8080">Enlace 1</dd>
 <dd><a href="https://github.com/Arquisoft/Inci_e1a/wiki/Despliegue-en-AWS/">Enlace 2</dd>
 <dd><a href="https://github.com/Arquisoft/Inci_e1a/wiki/Despliegue-en-AWS/">Enlace 3</dd>
 <dd><a href="https://github.com/Arquisoft/Inci_e1a/wiki/Despliegue-en-AWS/">Enlace 4</dd>
