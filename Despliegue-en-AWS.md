@@ -15,15 +15,15 @@ Cada módulo está desplegado en su máquina independiente del resto.
 </tr>
 <tr>
 <td>Loader</td>
-<td>52.88.207.156</td>
+<td>18.236.130.154</td>
 </tr>
 <tr>
 <td>Manager</td>
-<td>34.217.28.2</td>
+<td>34.214.22.214</td>
 </tr>
 <tr>
 <td>Dashboard</td>
-<td>54.203.151.22</td>
+<td>54.214.126.54</td>
 </tr>
 </table>
 
@@ -50,14 +50,14 @@ Además de los módulos, las bases de datos también están desplegadas en insta
 </tr>
 <tr>
 <td>Loader/Agent</td>
-<td>54.190.197.178:3306</td>
+<td>52.26.157.117:3306</td>
 <td>agent</td>
 <td>agent</td>
 <td>respeto</td>
 </tr>
 <tr>
 <td>InciManager/InciDashboard</td>
-<td>34.210.218.163:3306</td>
+<td>54.214.126.54:3306</td>
 <td>inci</td>
 <td>inci</td>
 <td>respeto</td>
