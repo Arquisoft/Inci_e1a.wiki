@@ -11,7 +11,7 @@ Cada módulo está desplegado en su máquina independiente del resto.
 </tr>
 <tr>
 <td>Agent</td>
-<td>18.236.186.26</td>
+<td>54.218.124.96</td>
 </tr>
 <tr>
 <td>Loader</td>
