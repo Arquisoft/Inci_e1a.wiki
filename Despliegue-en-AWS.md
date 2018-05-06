@@ -57,7 +57,7 @@ Además de los módulos, las bases de datos también están desplegadas en insta
 </tr>
 <tr>
 <td>InciManager/InciDashboard</td>
-<td>54.214.126.54:3306</td>
+<td>34.217.75.183:3306</td>
 <td>inci</td>
 <td>inci</td>
 <td>respeto</td>
