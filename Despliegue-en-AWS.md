@@ -32,7 +32,7 @@ Cada módulo está desplegado en su máquina independiente del resto.
 </tr>
 </table>
 
-Para acceder a las máquinas, por SSH usuario "ubuntu" usando clave privada (pedir).
+Para acceder a las máquinas, por SSH usuario "ubuntu" usando clave privada ([clave](https://unioviedo-my.sharepoint.com/:u:/g/personal/uo252367_uniovi_es/Eb2z7qfvEvJHtNIhiJD9cXcBjLPi9cA0QjJ9W7vrb1OYtg?e=Q8KJaq)).
 
 Tras hacer cambios en la rama máster de cada módulo:
 * Acceder a la máquinaX
