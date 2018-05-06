@@ -8,22 +8,27 @@ Cada módulo está desplegado en su máquina independiente del resto.
 <tr>
 <th>Módulo</th>
 <th>ip</th>
+<th>Puerto</th>
 </tr>
 <tr>
 <td>Agent</td>
 <td>54.218.124.96</td>
+<td>8090</td>
 </tr>
 <tr>
 <td>Loader</td>
 <td>18.236.130.154</td>
+<td></td>
 </tr>
 <tr>
 <td>Manager</td>
 <td>34.214.22.214</td>
+<td>8080</td>
 </tr>
 <tr>
 <td>Dashboard</td>
 <td>54.214.126.54</td>
+<td>9090</td>
 </tr>
 </table>
 
